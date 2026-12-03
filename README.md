@@ -1,8 +1,8 @@
 ## <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="20px"> Hi, I'm Runze (Ryan) Li!
 
-- 💻 I'm currently using the Linux Platform and programming in Java 
+- 💻 I'm currently using the Linux Platform and programming in Java, C#
 - 🔍 I'm exploring LLM and AI Agent tools
-- 💼 Working as a **Software Engineer** @ Huawei
+- 💼 Working as a **Software Engineer** @ DHHI
 - 💰 I'm highly motivated to earn money
 - 💡 I'm a code porter with Ctrl-C and Ctrl-V (just kidding)
 - 🎓 Education: M.S. in Computer @ NYU | B.Eng in Computer Science @ TJU
